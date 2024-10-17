@@ -46,3 +46,11 @@ Welcome to the Repo2 wiki!
 **Paso 13:** Ejecutar el comando **git commit -a -m "segundo commit"** (El comando **git add .** sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
 
 ![Paso 11](https://github.com/user-attachments/assets/fb9db890-bf84-4927-bb48-d64bfd6836ed)
+
+**Paso 14:** Ejecutar comando **git push**
+
+![Paso 12](https://github.com/user-attachments/assets/1dbe9219-9a04-41fa-a8dd-36cb2bbc8b86)
+
+**Paso 15:** Verificar que el repositorio en su cuenta de github esté actualizado.
+
+![Paso 13](https://github.com/user-attachments/assets/d15afd4d-5623-473f-98a9-cca4cb0c276f)
