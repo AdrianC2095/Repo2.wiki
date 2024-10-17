@@ -26,3 +26,10 @@ Welcome to the Repo2 wiki!
 **Paso 9:** Ejecutar el comando **git commit -a -m "primer commit"**
 
 ![Paso 7](https://github.com/user-attachments/assets/ba22527d-f68c-48de-a0ec-10f16afcde55)
+
+**Paso 10:** Ejecutar comando **git push**
+
+![Paso 8](https://github.com/user-attachments/assets/2af2912a-f3af-4012-925e-fe881d9d5956)
+
+**Paso 11:** Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+![Paso 9](https://github.com/user-attachments/assets/d9fa5f1a-fcfc-4a53-9262-dc14e460d7d3)
