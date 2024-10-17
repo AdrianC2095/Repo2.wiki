@@ -38,6 +38,6 @@ Welcome to the Repo2 wiki!
 **Ejemplo de Java**
 **Manejado desde GitHub**
 **Versionado a través de Git**
-**Creado por <ubicar su usuario de github>**
+**Creado por (ubicar su usuario de github)**
 
 ![Paso 10](https://github.com/user-attachments/assets/d365737f-5be5-4387-b4f3-b105a10658ca)
