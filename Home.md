@@ -6,4 +6,4 @@ Welcome to the Repo2 wiki!
 **Paso 2:** Instalación de Git
 ![Captura de pantalla 2024-10-17 122928](https://github.com/user-attachments/assets/79fa6f53-ac92-436f-b244-e4098ff232da)
 **Paso 3:** Git sincronización a Git Hub
-![Paso 1](https://github.com/user-attachments/assets/95bae161-f503-400e-bb48-8104c9b291b5)
+![Paso 1](https://github.com/user-attachments/assets/cc23d5db-8f27-4efb-b482-cdc354934ea3)
