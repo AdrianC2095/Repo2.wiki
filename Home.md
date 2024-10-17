@@ -20,6 +20,3 @@ Welcome to the Repo2 wiki!
 **Paso 7:** Ejecutar comando **git status**
 ![Paso 5](https://github.com/user-attachments/assets/3a539e8a-ded3-4813-82f6-e4917cba8f8c)
 **Paso 8:** Ejecutar comando **git add .**
-![Status](https://github.com/user-attachments/assets/e1212662-39f8-42f8-b759-c74941c646ee)
-**Paso 9:** Ejecutar comando **git commit -a -m "primer commit"**
-![Paso 7](https://github.com/user-attachments/assets/d87f42ee-036d-4408-96d8-4dbe125c2f6c)
