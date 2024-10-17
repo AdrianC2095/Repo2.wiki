@@ -2,23 +2,37 @@ Welcome to the Repo2 wiki!
 
 **En este trabajo vamos a documentar nuestro workspace cada proceso para establecer nuestro espacio de trabajo como programador JDK, NB, GIT, GIT HUB**
 **Paso 1:** Creación usuario de Git Hub
+
 ![Screenshot 2024-10-17 at 12-28-02 GitHub Dashboard](https://github.com/user-attachments/assets/24a15566-905c-447d-b8bd-6f454c208cb4)
+
 **Paso 2:** Instalación de Git
+
 ![Captura de pantalla 2024-10-17 122928](https://github.com/user-attachments/assets/79fa6f53-ac92-436f-b244-e4098ff232da)
+
 **Paso 3:** Git sincronización a Git Hub
+
 ![Paso 1](https://github.com/user-attachments/assets/cc23d5db-8f27-4efb-b482-cdc354934ea3)
+
 **Paso 4:** Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+
 ![Paso 2](https://github.com/user-attachments/assets/9fa62d0b-a6cd-4edb-a0e0-e954a4b6e19e)
+
 **Paso 5:** En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
 **Ejemplo básico de Java**
 **Versionado a través de Git**
 **Manejado desde GitHub**
 **Recuerde usar la sentencia**
+
 ![Paso 3](https://github.com/user-attachments/assets/ac2592a1-ba86-4fa4-9ebd-92d74b7b0285)
+
 **Paso 6:** Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, **pwd**)
+
 ![Paso 4](https://github.com/user-attachments/assets/cb9e8530-25f0-477d-8979-c11bee079a5d)
+
 **Paso 7:** Ejecutar comando **git status**
+
 ![Paso 5](https://github.com/user-attachments/assets/3a539e8a-ded3-4813-82f6-e4917cba8f8c)
+
 **Paso 8:** Ejecutar comando **git add .**
 
 ![Status](https://github.com/user-attachments/assets/7b104c81-aade-4d69-8376-1906c8fb1f61)
