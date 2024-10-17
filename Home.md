@@ -16,5 +16,6 @@ Welcome to the Repo2 wiki!
 **Recuerde usar la sentencia**
 ![Paso 3](https://github.com/user-attachments/assets/ac2592a1-ba86-4fa4-9ebd-92d74b7b0285)
 **Paso 6:** Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
-![Paso 4](https://github.com/user-attachments/assets/5d25d50f-895c-4bf0-a386-a5227a634351)
+![Paso 4](https://github.com/user-attachments/assets/cb9e8530-25f0-477d-8979-c11bee079a5d)
+
 
