@@ -9,3 +9,10 @@ Welcome to the Repo2 wiki!
 ![Paso 1](https://github.com/user-attachments/assets/cc23d5db-8f27-4efb-b482-cdc354934ea3)
 **Paso 4:** Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 ![Paso 2](https://github.com/user-attachments/assets/9fa62d0b-a6cd-4edb-a0e0-e954a4b6e19e)
+**Paso 5:** En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
+**Ejemplo básico de Java**
+**Versionado a través de Git**
+**Manejado desde GitHub**
+**Recuerde usar la sentencia**
+![Paso 3](https://github.com/user-attachments/assets/ac2592a1-ba86-4fa4-9ebd-92d74b7b0285)
+
