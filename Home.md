@@ -103,3 +103,6 @@ Welcome to the Repo2 wiki!
 ![Paso 21](https://github.com/user-attachments/assets/46b14872-f7ff-43af-a62f-e4fa5872bcee)
 
 **Paso 23:** Verificar que el repositorio en su cuenta de github esté actualizado.
+
+![Paso 22](https://github.com/user-attachments/assets/589b1eb2-0f2d-4663-ba02-872b9d8596cb)
+![Paso 22-1](https://github.com/user-attachments/assets/c92a9cc1-50d9-43ca-9b52-a60f39c139b5)
