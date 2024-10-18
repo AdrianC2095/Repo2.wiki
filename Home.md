@@ -84,4 +84,22 @@ Welcome to the Repo2 wiki!
 
 **Paso 18:** Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
 
+![Paso 17](https://github.com/user-attachments/assets/ee8410f6-958f-4a8d-a9d8-b3c045294797)
 
+**Paso 19:** Ejecutar el comando **git status*
+
+![Paso 18](https://github.com/user-attachments/assets/ca97599a-fb21-4875-8d02-8518ec2f8d77)
+
+**Paso 20:** Ejecutar comando **git add .**
+
+![Paso 19](https://github.com/user-attachments/assets/6df5d8be-783a-460a-9ff9-90bf67c3d2ad)
+
+**Paso 21:** Ejecutar comando **git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"**
+
+![Paso 20](https://github.com/user-attachments/assets/ddf081ec-ff81-4382-ad0d-f985b10aca49)
+
+**Paso 22:** Ejecutar comando **git push**
+
+![Paso 21](https://github.com/user-attachments/assets/46b14872-f7ff-43af-a62f-e4fa5872bcee)
+
+**Paso 23:** Verificar que el repositorio en su cuenta de github esté actualizado.
