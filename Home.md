@@ -68,3 +68,20 @@ Welcome to the Repo2 wiki!
 **Paso 15:** Verificar que el repositorio en su cuenta de github esté actualizado.
 
 ![Paso 13](https://github.com/user-attachments/assets/d15afd4d-5623-473f-98a9-cca4cb0c276f)
+
+**Paso 16:** Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+
+![Paso 15-1](https://github.com/user-attachments/assets/56b2d1a5-f293-4802-a872-cdb4d838bb08)
+
+**Paso 17:** En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa:
+
+**Ejemplo dos básico de Java**
+**Versionado a través de Git**
+**Manejado desde GitHub**
+**Además se usar GitHubClassroom**
+
+![Paso 16](https://github.com/user-attachments/assets/eb9f35a8-73b0-4325-bc9f-911657ed1a2f)
+
+**Paso 18:** Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
+
+
